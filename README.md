@@ -8,8 +8,7 @@
 
 <p align="center">
   Watch every power line with the fewest sensors, using a quantum algorithm.<br>
-  <b>Team 1 · Challenge 3 · KACST Qiskit Fall Fest 2026</b>
-</p>
+  <b>🥉 3rd Place · Team 1 · Challenge 3 · KACST Qiskit Fall Fest 2026</b></p>
 
 <p align="center">
   <a href="https://bandarai.github.io/kacst-qiskit-fall-fest-2026/">🖥️ Product</a> ·
